@@ -5,7 +5,7 @@ version: "3.8"
 
 services:
   static:
-    image: nginx:1.31.10-alpine
+    image: nginx:1.31.11-alpine
     networks:
       - proxy
     volumes:
